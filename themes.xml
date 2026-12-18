@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SupersoundVip.Glass" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/glass_bg_dark</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="colorPrimary">@color/glass_accent_cyan</item>
+    </style>
+
+    <color name="glass_bg_dark">#070A12</color>
+    <color name="glass_flat_dark">#10131A</color>
+    <color name="glass_flat_card">#1A1F2B</color>
+    <color name="glass_alert_red">#FF3B5C</color>
+    <color name="glass_text_primary">#F5F8FF</color>
+    <color name="glass_text_secondary">#9FB0CC</color>
+    <color name="glass_accent_cyan">#7CE8FF</color>
+    <color name="glass_accent_violet">#B59BFF</color>
+</resources>
